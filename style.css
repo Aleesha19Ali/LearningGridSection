@@ -1,0 +1,101 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+ font-family: Arial, Helvetica, sans-serif;padding: 40px;
+}
+.container{
+  max-width: 80%;
+  display: grid;
+  grid-template-columns:repeat(4,1fr);
+  gap: 30px;
+  background-color: #ecf2f7;
+  border-radius: 10px;
+  box-shadow: 0px 3px 4px rgba(0, 0, 0, .3);
+  padding: 50px;
+}
+.card{
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.Daniel-Clifford{
+  background-color: rgb(115,63,200);
+    grid-column: 1 / 3;
+
+}
+.Jonathan-Walters{
+  background-color: #49556b;
+ 
+}
+
+.Kira-Whittle{
+  background-color: #ffffff;
+  color: black;
+  grid-column: 4/ 5;
+  grid-row: 1 / 3;
+
+}
+
+.Jeanette-Harmon{
+  background-color: white;
+  color: black;
+  
+}
+.Patrick-Abrams{
+  background-color: #191f2d;
+ color: white;
+   grid-column: 2 / 4;
+
+} 
+.intro{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.intro img{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid black;
+  object-fit: cover;
+}
+.intro h2{
+  font-size: 14px;
+  margin-bottom: 5px;
+  opacity: .7;
+}
+.intro p{
+  font-size: 12px;
+  
+     opacity: 0.7;
+
+
+}
+.Kira{
+  line-height: 1.5;
+}
+.info{
+  font-size: 20px;
+  font-weight: normal;
+  word-spacing: 1px;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+.details{
+  opacity: 0.8;
+  line-height: 1.3;
+}
+
+
+
+
